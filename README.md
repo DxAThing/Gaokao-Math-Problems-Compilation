@@ -1,4 +1,8 @@
-# 高考数学题库
+# 高考数学题库 / Gaokao Math Problems Compilation
+
+> **English Overview**: An open-source LaTeX & TikZ corpus and build pipeline for China's National College Entrance Examination (Gaokao) mathematics papers from **1952 to 2026** — covering **777 exam papers**, **16,321 problems** (with full solutions), and **3,599 TikZ vector figures**. Compiles via XeLaTeX (`make pdf`) into standalone problem (`Compilation.pdf`) and solution (`Compilation-answer.pdf`) volumes. Pre-built PDFs are published on [Releases](https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/releases). See [Roadmap (#8)](https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/issues/8) and [CONTRIBUTING.md](./CONTRIBUTING.md) to get involved. Licensed under [CC BY-SA 4.0](./LICENSE).
+
+---
 
 本仓库收录 1952–2026 年历年高考数学真题的 LaTeX 源码、分类索引与配套题图，目前共 **777 份试卷、16,321 道试题**，可分别编译为试题版（`Compilation.pdf`）与答案解析版（`Compilation-answer.pdf`）。
 
